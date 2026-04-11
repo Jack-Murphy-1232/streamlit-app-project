@@ -1,16 +1,17 @@
-# streamlit-app-project-Investment-Calculator
+# Investment Freedom Calculator
+Jack Murphy 
 
-## Student Name
-Jack Murphy
+This app helps users calculate how much money they need invested to achieve financial independence. It uses the 4% rule to estimate the required investment based on monthly expenses. Users can also input an expected annual return and time horizon to estimate how much they need to invest today to reach their goal.
 
-## App Description
-This app helps users determine how much money they need invested to achieve financial independence. By entering their monthly expenses, the app calculates the required investment using the 4% rule to generate that income annually. It also allows users to input an expected average annual return and a time horizon to estimate how much they need to grow their investments to reach that goal.
-
-## Intended Users
-This app is intended for individuals interested in personal finance, investing, and financial independence, especially students and young professionals.
+## Current Features
+- Input monthly expenses
+- Calculate annual expenses
+- Calculate required investment using the 4% rule
+- Input expected annual return
+- Input number of years
+- Estimate required investment today based on growth
 
 ## Planned Features
-- Calculate required investment using the 4% rule
-- Input average annual return to project growth
-- Input number of years to reach goal
-- Estimate future investment value
+- Add charts to visualize investment growth
+- Allow users to track savings progress
+- Add comparison scenarios (different returns or timelines)
